@@ -1,4 +1,4 @@
-# EGR 126 PROJECT 2 — ROCKET CHALLENGE
+# EGR 126 Project 2 — Rocket Challenge
 
 ## Setup
 1. Extract ZIP. Open RocketChallenge.cpp in your existing C++17 environment.
