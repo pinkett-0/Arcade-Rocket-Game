@@ -1,7 +1,7 @@
 # EGR 126 Project 2 — Rocket Challenge
 
 ## Setup
-1. Extract ZIP. Open RocketChallenge.cpp in your existing C++17 environment.
+1. Download files. Open RocketChallenge.cpp in your existing C++17 environment.
 2. Keep rocket_config.txt in the working directory. Compile and run.
    OnlineGDB: create/upload the text file in the project and click Run.
    Windows/macOS: use your existing IDE, or g++ -std=c++17 RocketChallenge.cpp -o RocketChallenge (Windows: add .exe).
