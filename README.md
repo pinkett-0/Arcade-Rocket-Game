@@ -1,4 +1,4 @@
-# EGR 126 Project 2 — Rocket Challenge
+# EGR 126 Project — Rocket Challenge
 
 ## Setup
 1. Download folder with files. Open RocketChallenge.cpp in your existing environment.
