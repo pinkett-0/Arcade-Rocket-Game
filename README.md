@@ -1,7 +1,7 @@
 # EGR 126 Project — Rocket Challenge
 
 ## Setup
-1. Download folder with files. Open RocketChallenge.cpp in your existing environment.
+1. Download zip folder with files and extract. Open RocketChallenge.cpp in your existing environment.
 2. Keep Rocket_Config.txt in the working directory/folder. Compile and run (with a C++ compiler).
 3. Select mode 1 to generate rocket_simulation.txt. Retrieve it from the working directory.
 4. Double-click RocketGame.html, upload rocket_simulation.txt, play, and export game_attempts.txt after the session ends.
