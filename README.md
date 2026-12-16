@@ -1,6 +1,6 @@
 # EGR 126 Project — Rocket Challenge
 
-Description: 
+Description: To play this game, generate a rocket simulation file with the given C++ file, which makes the html operatable as a game. 
 
 ## Setup
 1. Download zip folder with files and extract. Open RocketChallenge.cpp in your existing environment.
